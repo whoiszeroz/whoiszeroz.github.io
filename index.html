@@ -58,7 +58,7 @@ nav ul a{text-decoration:none;color:var(--mute);font-weight:550}nav ul a:hover{c
 <header class="hero" id="top">
   <div class="wrap">
     <h1>Eduard Fitel</h1>
-    <p><b>Business student at WU Vienna. I build tools with AI and code</b>, mostly to fix problems in my own life: money, studying, running my week. Starting from zero and documenting it as ZERO-Z.</p>
+    <p><b>Business student at WU Vienna. I build tools with AI and code</b>, mostly to fix problems in my own life: studying, running my week, selling things online. Starting from zero and documenting it as ZERO-Z.</p>
     <div class="cta"><a class="btn solid" href="#projects">See what I built</a><a class="btn" href="#contact">Get in touch</a></div>
   </div>
   <svg class="mtn" id="mtn" viewBox="0 0 1200 420" role="img" aria-label="A mountain with a trail from the valley to the summit; each stop on the trail is a project, in the order I built them.">
@@ -152,8 +152,6 @@ const LINKS = {
 const GH = n => LINKS.github ? LINKS.github.replace(/\/$/,"") + "/" + n : "";
 
 const P = [
-  {id:"sol",n:"Sol Wallet Tracker",k:"Telegram bot · Node.js",d:"blue",x:"Watches a Solana wallet live and sends me a Telegram message every time it buys or sells a token, with links to the transaction.",s:["Node.js","Solana web3.js","Telegram Bot API"],l:[["Code on GitHub",GH("sol-wallet-tracker")]]},
-  {id:"ledger",n:"Ledger",k:"Budget app (PWA)",d:"red",x:"My own budget tracker that installs on my phone like an app: accounts, categories, receipts, savings goals, monthly payments that add themselves, and a budgeter that shows what's left this month.",s:["HTML/CSS/JS","PWA","Built with Claude"],l:[["Code on GitHub",""]]},
   {id:"lifeos",n:"LIFE OS",k:"Obsidian system",d:"black",x:"One Obsidian vault that runs my week: habits, workouts, golf, budget, uni courses, work and content. JavaScript dashboards turn plain notes into an app, and Claude sorts my inbox into the right notes.",s:["Obsidian","Dataview JS","Claude"],l:[["Demo vault on GitHub",GH("life-os")]]},
   {id:"stoa",n:"Stoa",k:"Marketplace prototype",d:"red",x:"A clickable prototype of an open marketplace for digital products: search, product pages, demo checkout with instant download, and a seller flow that takes about a minute.",s:["HTML/CSS/JS","Product design","Built with Claude"],l:[["Try the prototype","https://claude.ai/artifact/YLQSkSCEGLeEmJsinydPWW"]]},
   {id:"study",n:"WU study tools",k:"AI study apps",d:"blue",x:"Mock exams with explanations, a study partner that quizzes me, and 20-minute flashcard sets, all made from my own lecture notes for my exams at WU.",s:["Claude","HTML/JS"],l:[["Private (uni material)",null]]},
@@ -183,7 +181,7 @@ document.getElementById("socials").innerHTML = S.map(([n,v,h])=> v
 
 /* trail stops on the mountain */
 const tr = document.getElementById("trail"), g = document.getElementById("stops"), L = tr.getTotalLength();
-const at = [0.04,0.2,0.36,0.5,0.64,0.8,1];
+const at = [0.08,0.3,0.55,0.78,1];
 g.innerHTML = P.map((p,i)=>{const pt=tr.getPointAtLength(L*at[i]);const col=p.d==="blue"?"var(--blue)":p.d==="red"?"var(--red)":"#1a1a1a";const right=pt.x<1000;
   return `<a class="stop" href="#${p.id}" aria-label="${esc(p.n)}"><circle cx="${pt.x}" cy="${pt.y}" r="14" stroke="${col}"/><text x="${pt.x}" y="${pt.y+5}" text-anchor="middle" style="font-weight:800">${i+1}</text><text class="lab" x="${pt.x+(right?22:-22)}" y="${pt.y-12}" text-anchor="${right?"start":"end"}">${esc(p.n)}</text></a>`}).join("");
 }
