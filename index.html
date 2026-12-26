@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eduard Fitel · ZERO-Z</title>
-<meta name="claude:search" content="A personal portfolio website for a business student who builds tools with AI and code. It shows his projects as stops along a hand-drawn mountain trail, with a list of each project, what it does, how it was built and where to try it, plus certificates in progress and links to his channels. Alpine piste-map look in snow white, slate and piste red and blue.">
-<meta name="description" content="Eduard Fitel (ZERO-Z): business student at WU Vienna who builds tools with AI and code. Projects, certificates and links.">
+<title>Eduard Fitel</title>
+<meta name="claude:search" content="A personal portfolio website for a business student who builds tools with AI and code. It shows his projects as stops along a hand-drawn mountain trail, with a list of each project, what it does, how it was built and where to try it, plus certificates in progress and links. Alpine piste-map look in snow white, slate and piste red and blue.">
+<meta name="description" content="Eduard Fitel: business student at WU Vienna who builds tools with AI and code. Projects, certificates and links.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: plain, direct, a 19-year-old who builds things and shows the work.
-   IDEA: an Austrian piste map: the journey from zero is a trail up a mountain, each project a stop.
+/* VOICE: plain, direct, a 20-year-old who builds things and shows the work.
+   IDEA: an Austrian piste map: the journey is a trail up a mountain, each project a stop.
    PICTURE: wide SVG mountain with a dashed trail and numbered stop markers (projects in the order built).
    COLOUR and TYPE: snow white, slate ink, piste red + piste blue as signage; Archivo wide for signs, normal width for text.
    LAYOUT: nav, mountain hero full width, project rows like a piste board, now/next, certificates, contact. */
@@ -38,7 +38,7 @@ nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0;flex-wr
 nav ul a{text-decoration:none;color:var(--mute);font-weight:550}nav ul a:hover{color:var(--ink)}
 @media(max-width:600px){nav ul{margin:0;gap:14px;font-size:15px}}
 </style>
-<nav><div class="wrap"><a class="logo" href="#top"><i></i>ZERO-Z</a><ul><li><a href="#projects">Projects</a></li><li><a href="#now">Now</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<nav><div class="wrap"><ul><li><a href="#projects">Projects</a></li><li><a href="#now">Now</a></li><li><a href="#photos">Photos</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 
 <style>
 .hero{position:relative;background:linear-gradient(var(--bg2),var(--bg) 85%);overflow:hidden}
@@ -46,6 +46,10 @@ nav ul a{text-decoration:none;color:var(--mute);font-weight:550}nav ul a:hover{c
 .hero h1{font-size:clamp(44px,8vw,96px);font-weight:800;letter-spacing:-.01em}
 .hero p{font-size:clamp(17px,1.6vw,20px);max-width:56ch;margin:18px 0 0;color:var(--mute)}
 .hero p b{color:var(--ink);font-weight:650}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.portrait{margin:0;justify-self:end;width:min(100%,380px)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:18px;border:4px solid var(--snow);box-shadow:0 12px 40px rgb(0 0 0 / .18)}
+@media(max-width:760px){.hero-grid{grid-template-columns:minmax(0,1fr)}.portrait{justify-self:start;width:min(100%,300px)}}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:650;text-decoration:none;border:2px solid var(--ink)}
 .btn.solid{background:var(--ink);color:var(--bg)}
@@ -56,10 +60,13 @@ nav ul a{text-decoration:none;color:var(--mute);font-weight:550}nav ul a:hover{c
 @media(max-width:600px){.mtn .lab{display:none}}
 </style>
 <header class="hero" id="top">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div>
     <h1>Eduard Fitel</h1>
-    <p><b>Business student at WU Vienna. I build tools with AI and code</b>, mostly to fix problems in my own life: studying, running my week, selling things online. Starting from zero and documenting it as ZERO-Z.</p>
-    <div class="cta"><a class="btn solid" href="#projects">See what I built</a><a class="btn" href="#contact">Get in touch</a></div>
+    <p><b>Business student at WU Vienna on the way to building my own companies.</b> I helped open two gaming café locations in Vienna, I keep day-to-day operations running, and when something is slow or annoying I build a tool for it with AI and code. Code is one of my tools, not the whole story.</p>
+    <div class="cta"><a class="btn solid" href="#projects">See what I've done</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div>
+    <figure class="portrait"><img src="images/portrait.jpg" alt="Eduard sitting on a wooden lounge chair on the WU Vienna campus" width="1041" height="1400"></figure>
   </div>
   <svg class="mtn" id="mtn" viewBox="0 0 1200 420" role="img" aria-label="A mountain with a trail from the valley to the summit; each stop on the trail is a project, in the order I built them.">
     <defs>
@@ -83,13 +90,13 @@ nav ul a{text-decoration:none;color:var(--mute);font-weight:550}nav ul a:hover{c
 .row h3{font-size:22px;font-weight:750}.row .kind{color:var(--mute);font-size:14.5px;margin-top:4px}
 .row p{margin:0}.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
 .stack li{font-size:13.5px;padding:2px 10px;border-radius:999px;background:var(--bg2);white-space:nowrap}
-.links{display:flex;flex-direction:column;gap:6px;font-weight:600}.links span{color:var(--mute);font-weight:500;font-size:14.5px}
+.links{display:flex;flex-direction:column;gap:6px;font-weight:600}.pimg{width:100%;max-width:220px;aspect-ratio:4/3;object-fit:cover;object-position:50% 45%;border-radius:10px;margin-top:6px}.links span{color:var(--mute);font-weight:500;font-size:14.5px}
 .key{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:14.5px;margin:-10px 0 22px}.key b{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
 @media(max-width:820px){.row{grid-template-columns:52px minmax(0,1fr)}.row>.desc,.row .links{grid-column:2}}
 </style>
 <section class="band" id="projects"><div class="wrap">
-  <h2>Projects</h2>
-  <p class="lede">Everything I've built so far, in the order I built it. The disc shows how big each one is, like a piste sign.</p>
+  <h2>What I've built</h2>
+  <p class="lede">Businesses, systems and tools, in the order I did them. The disc shows how big each one is, like a piste sign.</p>
   <div class="key"><span><b style="background:var(--blue)"></b>Small build</span><span><b style="background:var(--red)"></b>Medium</span><span><b style="background:#1a1a1a"></b>Big system</span></div>
   <div class="board" id="board"></div>
 </div></section>
@@ -107,9 +114,30 @@ nav ul a{text-decoration:none;color:var(--mute);font-weight:550}nav ul a:hover{c
   <h2>Now and next</h2>
   <p class="lede">What I'm working on this winter, and what I'm building after exams.</p>
   <div class="cols">
-    <div><h3>Now</h3><ul><li>Exams at WU (Business, Economics and Social Sciences)</li><li>Training to become a licensed ski instructor</li><li>One YouTube video a week as ZERO-Z</li></ul></div>
-    <div><h3>Building next</h3><ul><li>A Claude skill that turns a finished project into a LinkedIn post</li><li>A DCF valuation of a listed Austrian company</li><li>A financial statement analyzer: annual report in, ratios out</li></ul></div>
-    <div><h3>Outside the screen</h3><ul><li>Golf: working my handicap down to single digits</li><li>Gym twice a week</li><li>Motorcycle rides and time in the mountains</li></ul></div>
+    <div><h3>Now</h3><ul><li>A lot of studying: first-semester exams at WU (law, maths, business planning)</li><li>Looking into a law degree alongside Business &amp; Economics</li><li>Getting ready for my ski instructor course, coming up this winter</li><li>Filming the journey on YouTube</li></ul></div>
+    <div><h3>Building next</h3><ul><li>The café chatbot, from demo to live on Instagram and WhatsApp</li><li>A DCF valuation of a listed Austrian company</li></ul></div>
+    <div><h3>Outside the screen</h3><ul><li>Golf: working my handicap down to single digits</li><li>Gym twice a week</li><li>Motorcycle rides and time in the mountains</li><li>Coming up this summer: my FB2 boat licence</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.photos figure{margin:0;position:relative;overflow:hidden;border-radius:12px;background:var(--bg2)}
+.photos img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}
+.photos figure:hover img{transform:scale(1.03)}
+.photos figcaption{position:absolute;left:10px;bottom:10px;padding:3px 10px;border-radius:999px;background:rgb(16 26 31 / .72);color:#fff;font-size:13.5px;font-weight:600}
+.photos .wide{grid-column:span 2}.photos .wide img{aspect-ratio:auto;height:100%;position:absolute;inset:0}
+@media(max-width:760px){.photos{grid-template-columns:repeat(2,minmax(0,1fr))}.photos .wide{grid-column:span 2;aspect-ratio:16/10}.photos .wide img{position:static;aspect-ratio:16/10}}
+</style>
+<section class="band" id="photos"><div class="wrap">
+  <h2>Off the screen</h2>
+  <p class="lede">Golf, skiing and rides around Vienna.</p>
+  <div class="photos">
+    <figure class="wide"><img src="images/ski.jpg" alt="Eduard mid-jump on skis above a snowy slope, hills and fog behind" loading="lazy"><figcaption>On the slopes</figcaption></figure>
+    <figure><img src="images/golf.jpg" alt="Eduard on a golf course in a red polo, leaning on a club" loading="lazy"><figcaption>Golf</figcaption></figure>
+    <figure><img src="images/golf-range.jpg" alt="Eduard hitting a drive on a covered driving range" loading="lazy"><figcaption>Range session</figcaption></figure>
+    <figure><img src="images/golf-evening.jpg" alt="Silhouette of Eduard walking across a putting green at sunset" loading="lazy"><figcaption>Evening round</figcaption></figure>
+    <figure><img src="images/ride.jpg" alt="Eduard's motorcycle parked above Vienna at dusk" loading="lazy"><figcaption>Rides above Vienna</figcaption></figure>
   </div>
 </div></section>
 
@@ -133,7 +161,7 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;text-align:ce
 </style>
 <section class="band contact" id="contact"><div class="wrap">
   <h2>Contact</h2>
-  <p class="lede">Internships, collaborations or just want to talk about something you're building? Reach me here.</p>
+  <p class="lede">Internships, business ideas, collaborations, or you just want to talk about something you're building? Write me.</p>
   <div class="socials" id="socials"></div>
 </div></section>
 <footer>Eduard Fitel · Vienna, Austria · Built by me, hosted on GitHub Pages</footer>
@@ -142,21 +170,21 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;text-align:ce
 {
 /* Fill in your links here. Leave a link empty ("") and the site shows "coming soon". */
 const LINKS = {
-  email: "",
-  linkedin: "",
+  email: "fitel.eduard@gmail.com",
+  linkedin: "https://www.linkedin.com/in/eduardfitel",
   github: "https://github.com/whoiszeroz",
-  youtube: "",
-  x: "",
-  tiktok: ""
+  youtube: "https://www.youtube.com/@whoiszeroz",
+  tiktok: "https://www.tiktok.com/@whoiszeroz"
 };
 const GH = n => LINKS.github ? LINKS.github.replace(/\/$/,"") + "/" + n : "";
 
 const P = [
-  {id:"lifeos",n:"LIFE OS",k:"Obsidian system",d:"black",x:"One Obsidian vault that runs my week: habits, workouts, golf, budget, uni courses, work and content. JavaScript dashboards turn plain notes into an app, and Claude sorts my inbox into the right notes.",s:["Obsidian","Dataview JS","Claude"],l:[["Demo vault on GitHub",GH("life-os")]]},
-  {id:"stoa",n:"Stoa",k:"Marketplace prototype",d:"red",x:"A clickable prototype of an open marketplace for digital products: search, product pages, demo checkout with instant download, and a seller flow that takes about a minute.",s:["HTML/CSS/JS","Product design","Built with Claude"],l:[["Try the prototype","https://claude.ai/artifact/YLQSkSCEGLeEmJsinydPWW"]]},
-  {id:"study",n:"WU study tools",k:"AI study apps",d:"blue",x:"Mock exams with explanations, a study partner that quizzes me, and 20-minute flashcard sets, all made from my own lecture notes for my exams at WU.",s:["Claude","HTML/JS"],l:[["Private (uni material)",null]]},
-  {id:"zeroz",n:"ZERO-Z",k:"YouTube channel",d:"red",x:"I film the process: uni, golf, the gym and everything I build. One long video a week, out on Wednesdays.",s:["Sony ZV-E10","DaVinci Resolve","DJI FPV"],l:[["Watch on YouTube",LINKS.youtube]]},
-  {id:"site",n:"This website",k:"Portfolio",d:"blue",x:"One page with everything I build. Written by hand in HTML and CSS and hosted for free on GitHub Pages.",s:["HTML/CSS","GitHub Pages"],l:[["Code on GitHub",GH(location.hostname.endsWith("github.io")?location.hostname:"website")]]}
+  {id:"ydw",n:"YouTube downloader",k:"First code project",d:"blue",x:"My first real program: a small tool to save YouTube videos for offline use. Where I learned to read docs, debug and ship something that works.",s:["Python"],l:[["Code on GitHub",GH("ydw")]]},
+  {id:"cafe",n:"Gaming café expansion",k:"Friendly Fire, now Team Liquid Café · Vienna",d:"black",x:"Helped open two new locations from planning to opening day: recruiting staff, coordinating construction crews, comparing offers for equipment and IT, building and repairing the gaming PCs. Today I work closely with the CEO on daily operations.",s:["Operations","Recruiting","Purchasing","IT setup"],l:[["Real business, not a side project",null]]},
+  {id:"study",n:"WU study tools",k:"AI study apps",d:"blue",x:"Mock exams with explanations, a study partner that quizzes me, and 20-minute flashcard sets, all made from my own lecture notes for my exams at WU.",s:["Claude","HTML/JS"],l:[["Private (uni material)",null]],img:["images/study.jpg","My exam setup in the WU library"]},
+  {id:"lifeos",n:"LIFE OS",k:"Obsidian system",d:"black",x:"One Obsidian vault that runs my life: focus for the day and week, uni courses and exams, workouts, budget and work. JavaScript dashboards turn plain notes into an app, my Apple Calendar lives inside it, and Claude sorts my inbox into the right notes. Now on version 2.",s:["Obsidian","Dataview JS","Claude"],l:[["Demo vault on GitHub (v1 + v2)",GH("life-os")]]},
+  {id:"youtube",n:"YouTube channel",k:"Documenting the journey",d:"red",x:"I film what I'm building and how I get there: uni, work, projects and the stuff in between. Filmed and edited myself.",s:["Sony ZV-E10","DaVinci Resolve","DJI FPV"],l:[["Watch on YouTube",LINKS.youtube]]},
+  {id:"chatbot",n:"Café chatbot",k:"AI customer service · in progress",d:"red",x:"An AI assistant that answers customer messages for the café on Instagram, and later WhatsApp. When a question needs a human, it alerts the right location's team. Demo first, then live.",s:["n8n","AI agents","Instagram API"],l:[["Demo in progress",null]]}
 ];
 const C = [
   ["Claude 101 (Anthropic Academy)","in progress"],["Bloomberg Market Concepts","next"],["CFI Excel + accounting courses","next"],["Google AI Essentials","planned"],["Microsoft Office Specialist: Excel","planned"],["Microsoft Azure AI Fundamentals","planned"]
@@ -169,19 +197,19 @@ document.getElementById("board").innerHTML = P.map((p,i)=>`
     <div class="disc ${p.d}" aria-label="Stop ${i+1}">${i+1}</div>
     <div><h3>${esc(p.n)}</h3><div class="kind">${esc(p.k)}</div></div>
     <div class="desc"><p>${esc(p.x)}</p><ul class="stack">${p.s.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>
-    <div class="links">${p.l.map(link).join("")}</div>
+    <div class="links">${p.l.map(link).join("")}${p.img?`<img class="pimg" src="${p.img[0]}" alt="${esc(p.img[1])}" loading="lazy">`:""}</div>
   </article>`).join("");
 
 document.getElementById("certs").innerHTML = C.map(([n,s])=>`<li class="${s==="done"?"done":""}"><span>${esc(n)}</span><small>${esc(s)}</small></li>`).join("");
 
-const S = [["Email",LINKS.email,LINKS.email?"mailto:"+LINKS.email:""],["LinkedIn",LINKS.linkedin],["GitHub",LINKS.github],["YouTube",LINKS.youtube],["X",LINKS.x],["TikTok",LINKS.tiktok]];
+const S = [["Email",LINKS.email,"mailto:"+LINKS.email],["LinkedIn",LINKS.linkedin],["GitHub",LINKS.github],["YouTube",LINKS.youtube],["TikTok",LINKS.tiktok]];
 document.getElementById("socials").innerHTML = S.map(([n,v,h])=> v
   ? `<a href="${esc(h||v)}" target="_blank" rel="noopener"><b>${esc(n)}</b><span>${esc(v.replace(/^https?:\/\/(www\.)?/,""))}</span></a>`
   : `<div><b>${esc(n)}</b><span>coming soon</span></div>`).join("");
 
 /* trail stops on the mountain */
 const tr = document.getElementById("trail"), g = document.getElementById("stops"), L = tr.getTotalLength();
-const at = [0.08,0.3,0.55,0.78,1];
+const at = [0.06,0.24,0.44,0.62,0.8,1];
 g.innerHTML = P.map((p,i)=>{const pt=tr.getPointAtLength(L*at[i]);const col=p.d==="blue"?"var(--blue)":p.d==="red"?"var(--red)":"#1a1a1a";const right=pt.x<1000;
   return `<a class="stop" href="#${p.id}" aria-label="${esc(p.n)}"><circle cx="${pt.x}" cy="${pt.y}" r="14" stroke="${col}"/><text x="${pt.x}" y="${pt.y+5}" text-anchor="middle" style="font-weight:800">${i+1}</text><text class="lab" x="${pt.x+(right?22:-22)}" y="${pt.y-12}" text-anchor="${right?"start":"end"}">${esc(p.n)}</text></a>`}).join("");
 }
